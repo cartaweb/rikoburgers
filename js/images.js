@@ -69,5 +69,6 @@ const IM={
   "miel_picante": "assets/img/miel_picante.jpg",
   "papas_fritas_con_queso_fundido": "assets/img/papas_fritas_con_queso_fundido.jpg",
   "papas_fritas_con_queso_fundido_y_crispy_bacon": "assets/img/papas_fritas_con_queso_fundido_y_crispy_bacon.jpg",
-  "nuggets_con_papas_fritas": "assets/img/nuggets_con_papas_fritas.jpg"
+  "nuggets_con_papas_fritas": "assets/img/nuggets_con_papas_fritas.jpg",
+  "la_nochebuena": "assets/img/la_nochebuena.jpg"
 };
