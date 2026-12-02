@@ -70,5 +70,9 @@ const IM={
   "papas_fritas_con_queso_fundido": "assets/img/papas_fritas_con_queso_fundido.jpg",
   "papas_fritas_con_queso_fundido_y_crispy_bacon": "assets/img/papas_fritas_con_queso_fundido_y_crispy_bacon.jpg",
   "nuggets_con_papas_fritas": "assets/img/nuggets_con_papas_fritas.jpg",
-  "la_nochebuena": "assets/img/la_nochebuena.jpg"
+  "la_nochebuena": "assets/img/la_nochebuena.jpg",
+  "jugo_de_limon": "assets/img/jugo_de_limon.jpg",
+  "jugo_de_cereza": "assets/img/jugo_de_cereza.jpg",
+  "jugo_de_chinola": "assets/img/jugo_de_chinola.jpg",
+  "jugo_de_fresa": "assets/img/jugo_de_fresa.jpg"
 };
